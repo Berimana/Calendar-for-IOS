@@ -28,12 +28,3 @@ with a note get a red dot. The month's notes are listed on the ruled lines under
   Coordinator writing to a `@Binding` (here: the user swiped, so we update `currentMonth`).
 - **Pages are created on demand.** The data source only answers "what's before / after this
   page?", so the calendar has no first or last month.
-
-## Exercises (easy → hard)
-1. Change `orientation` to `.horizontal` in `PageCurlView`: now it turns like a book.
-2. Change the paper colors, the fonts, or make the weekend columns light gray.
-3. Add a page-flip sound (`AVAudioPlayer`) in `didFinishAnimating`.
-4. Long-press a day to give it a color (holiday, birthday…). Save it like the notes.
-5. Replace `NotesStore` with **SwiftData** so a day can have several events with a time.
-6. Add a "day view": one page per day, like a tear-off calendar.
-7. Add a home-screen **widget** (WidgetKit) showing today's note.
